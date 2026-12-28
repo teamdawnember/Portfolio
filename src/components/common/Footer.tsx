@@ -15,7 +15,7 @@ export default function Footer() {
       </a>
       <div style={{ fontSize: 12.5, color: '#9A8468', letterSpacing: '0.04em' }}>
         <a href="/privacy/" style={{ color: '#C4A882', textDecoration: 'underline', textUnderlineOffset: 3 }}>Privacy Policy</a>
-        &nbsp;·&nbsp; Made with <span style={{ color: orange }}>&#9829;</span> by Anbu &amp; Aswin &nbsp;·&nbsp; © 2025 Dawn Ember
+        &nbsp;·&nbsp; Made with <span style={{ color: orange }}>&#9829;</span> by Anbu &amp; Aswin &nbsp;&middot;&nbsp; © {new Date().getFullYear()} DawnEmber
       </div>
     </div>
   );
